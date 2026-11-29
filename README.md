@@ -103,7 +103,7 @@ B.Tech AI & Data Science student (**8.5 CGPA**) with two internships and four co
 
 ### 5. [Unified Employee Service Application (Nexus AI Workplace OS)](https://github.com/lithik-raj/Unified_employee_service_application)
 > 🛠️ **Tools:** React, Vite, Node.js, Express, FastAPI, Python, face-api.js, WebAuthn, Socket.io, Vercel  
-> 🌐 **Live Vercel Application:** [https://unified-employee-service-application-lithik-rajs-projects.vercel.app/](https://unified-employee-service-application-lithik-rajs-projects.vercel.app/)  
+> 🌐 **Live Vercel Application:** [https://unified-employee-service-applicatio.vercel.app/](https://unified-employee-service-applicatio.vercel.app/)  
 > 🔗 **GitHub Repository:** [github.com/lithik-raj/Unified_employee_service_application](https://github.com/lithik-raj/Unified_employee_service_application)
 
 * Engineered for the **TN Impact Hackathon (Nexus)** as an intelligent, biometric-secured enterprise workspace OS.
@@ -115,7 +115,7 @@ B.Tech AI & Data Science student (**8.5 CGPA**) with two internships and four co
 
 * **TN Impact Hackathon (Nexus) — Team: Unified Employee Service Application**  
   * Built a secure-login enterprise employee portal connecting staff with HR for neural biometric attendance, payslip access, ticket raising, pending salary tracking, and AI query resolution.  
-  * 🌐 **Live Vercel Application:** [https://unified-employee-service-application-lithik-rajs-projects.vercel.app/](https://unified-employee-service-application-lithik-rajs-projects.vercel.app/)  
+  * 🌐 **Live Vercel Application:** [https://unified-employee-service-applicatio.vercel.app/](https://unified-employee-service-applicatio.vercel.app/)  
   * 🔗 **Repository:** [github.com/lithik-raj/Unified_employee_service_application](https://github.com/lithik-raj/Unified_employee_service_application)
 * **Codienych 1.0 — Individual: SAT Agro Sense AI**  
   * Predicts the most profitable crop from land cultivation history; analyzes ocean salinity and pH, and identifies nearby factories affecting agricultural land.  
@@ -139,7 +139,7 @@ B.Tech AI & Data Science student (**8.5 CGPA**) with two internships and four co
 ## 🌐 Live Deployments & Profiles
 
 * ⚡ **Vercel Projects Hub:** [https://vercel.com/lithik-rajs-projects](https://vercel.com/lithik-rajs-projects)
-* 🏢 **Unified Employee Service Application:** [https://unified-employee-service-application-lithik-rajs-projects.vercel.app/](https://unified-employee-service-application-lithik-rajs-projects.vercel.app/)
+* 🏢 **Unified Employee Service Application:** [https://unified-employee-service-applicatio.vercel.app/](https://unified-employee-service-applicatio.vercel.app/)
 * 🛰️ **SAT Agro Sense AI:** [https://satagrisense-ai.vercel.app/](https://satagrisense-ai.vercel.app/)
 * 🎓 **Student Placement Analytics:** [https://student-placement-analytics-system.vercel.app/](https://student-placement-analytics-system.vercel.app/)
 * 🤖 **Enterprise Multi-Agent AI System:** [https://enterprise-multi-agent-ai-system.vercel.app/](https://enterprise-multi-agent-ai-system.vercel.app/)
