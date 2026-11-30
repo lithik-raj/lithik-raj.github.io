@@ -42,7 +42,7 @@ B.Tech AI & Data Science student (**8.5 CGPA**) with two internships and product
 | **Software Development** | Flask, REST APIs, Database Integration, Git, GitHub, CI/CD, Docker, Kubernetes, Cloud Deployment |
 | **AI & Data** | Machine Learning, NLP, Generative AI, RAG, Vector Databases, FAISS, scikit-learn, Pandas, NumPy, spaCy, TF-IDF, GANs, Stable Diffusion |
 | **Agentic AI & LLMs** | Agentic AI, Multi-Agent Systems, LLM Integration, LangChain, LangGraph, Prompt Engineering, Open-source LLMs, AI Evaluation, Responsible AI |
-| **Additional** | Time-Series Forecasting, Business Automation, Text-to-Speech |
+| **Additional** | Time-Series Forecasting, Business Automation, Multilingual Text-to-Speech |
 | **Languages** | English (Fluent), Tamil (Native), Kannada (Conversational), Telugu (Basic) |
 
 ---
@@ -61,7 +61,7 @@ B.Tech AI & Data Science student (**8.5 CGPA**) with two internships and product
 
 ---
 
-## Live Production Projects (All 11 Projects + Portfolio)
+## Live Production Projects (All 10 Projects + Portfolio)
 
 | Project | Live Vercel App | GitHub Repository |
 | :--- | :--- | :--- |
@@ -69,25 +69,24 @@ B.Tech AI & Data Science student (**8.5 CGPA**) with two internships and product
 | **2. AI Resume Scanner & Job Recommendation System** | [ai-resume-scanner-and-job-recommend.vercel.app](https://ai-resume-scanner-and-job-recommend.vercel.app/) | [github.com/lithik-raj/AI-Resume-Scanner-and-Job-Recommendation-System](https://github.com/lithik-raj/AI-Resume-Scanner-and-Job-Recommendation-System) |
 | **3. Student Placement Analytics System** | [student-placement-analytics-system.vercel.app](https://student-placement-analytics-system.vercel.app/) | [github.com/lithik-raj/Student-Placement-Analytics-System](https://github.com/lithik-raj/Student-Placement-Analytics-System) |
 | **4. SatAgriSense AI (SAT Agro Sense AI)** | [satagrisense-ai.vercel.app](https://satagrisense-ai.vercel.app/) | [github.com/lithik-raj/SatAgriSense-AI](https://github.com/lithik-raj/SatAgriSense-AI) |
-| **5. Unified Employee Service Application** | [unified-employee-service-applicatio.vercel.app](https://unified-employee-service-applicatio.vercel.app/) | [github.com/lithik-raj/Unified_employee_service_application](https://github.com/lithik-raj/Unified_employee_service_application) |
+| **5. Unified Employee Service Application (with Integrated ML Services Suite & Quick-Fill Auth)** | [unified-employee-service-applicatio.vercel.app](https://unified-employee-service-applicatio.vercel.app/) | [github.com/lithik-raj/Unified_employee_service_application](https://github.com/lithik-raj/Unified_employee_service_application) |
 | **6. Text-to-Image Generation Pipeline** | [text-to-image-generation-pipeline.vercel.app](https://text-to-image-generation-pipeline.vercel.app/) | [github.com/lithik-raj/text-to-image-generation-pipeline](https://github.com/lithik-raj/text-to-image-generation-pipeline) |
 | **7. Stable Diffusion Artwork Fine-Tuning** | [stable-diffusion-artwork-fine-tunin.vercel.app](https://stable-diffusion-artwork-fine-tunin.vercel.app/) | [github.com/lithik-raj/Stable-Diffusion-Artwork-Fine-Tuning](https://github.com/lithik-raj/Stable-Diffusion-Artwork-Fine-Tuning) |
 | **8. Text Preprocessing and Embeddings** | [text-preprocessing-and-embeddings.vercel.app](https://text-preprocessing-and-embeddings.vercel.app/) | [github.com/lithik-raj/Text_Preprocessing_and_Embeddings](https://github.com/lithik-raj/Text_Preprocessing_and_Embeddings) |
 | **9. Intel AI Assistant** | [intel-ai-assistant.vercel.app](https://intel-ai-assistant.vercel.app/) | [github.com/lithik-raj/Intel_AI_Assistant](https://github.com/lithik-raj/Intel_AI_Assistant) |
 | **10. House Price Prediction ML** | [house-price-prediction-ml-zeta.vercel.app](https://house-price-prediction-ml-zeta.vercel.app/) | [github.com/lithik-raj/House-Price-Prediction-ML](https://github.com/lithik-raj/House-Price-Prediction-ML) |
-| **11. Workforce & Operations ML Services** | [ml-services-eight.vercel.app](https://ml-services-eight.vercel.app/) | [github.com/lithik-raj/ml-services](https://github.com/lithik-raj/ml-services) |
-| **12. Developer Portfolio & Resume Hub** | [lithik-rajgithubio.vercel.app](https://lithik-rajgithubio.vercel.app/) | [github.com/lithik-raj/lithik-raj.github.io](https://github.com/lithik-raj/lithik-raj.github.io) |
+| **11. Developer Portfolio & Resume Hub** | [lithik-rajgithubio.vercel.app](https://lithik-rajgithubio.vercel.app/) | [github.com/lithik-raj/lithik-raj.github.io](https://github.com/lithik-raj/lithik-raj.github.io) |
 
 ---
 
 ## Hackathons (Completed)
 
 * **TN Impact Hackathon (Nexus) — Team: Unified Employee Service Application**  
-  * Built a secure-login enterprise employee portal connecting staff with HR for neural biometric attendance, payslip access, ticket raising, pending salary tracking, and AI query resolution.  
+  * Built a secure-login enterprise employee portal with 1-click Quick-Fill access, neural biometric authentication, payslip access, ticket raising, integrated workforce ML diagnostics (burnout risk advisor, 5-class ticket SLA triage, security anomaly detection), and AI query resolution.  
   * **Live Vercel Application:** [https://unified-employee-service-applicatio.vercel.app/](https://unified-employee-service-applicatio.vercel.app/)  
   * **Repository:** [github.com/lithik-raj/Unified_employee_service_application](https://github.com/lithik-raj/Unified_employee_service_application)
 * **Codienych 1.0 — Individual: SAT Agro Sense AI**  
-  * Predicts the most profitable crop from land cultivation history; analyzes ocean salinity and pH, and identifies nearby factories affecting agricultural land.  
+  * Precision agricultural platform estimating crop profitability, soil & weather conditions, NDVI health, nearby industrial impacts, and AI agronomy guidance.  
   * **Live Vercel Application:** [https://satagrisense-ai.vercel.app/](https://satagrisense-ai.vercel.app/)  
   * **Repository:** [github.com/lithik-raj/SatAgriSense-AI](https://github.com/lithik-raj/SatAgriSense-AI)
 
